@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonsai Stroboscope</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="terrace-shell">
+    <header class="terrace-header">
+      <div class="title-group">
+        <span class="badge">MINIATURE TERRACE</span>
+        <h1>Bonsai Stroboscope</h1>
+      </div>
+      <div class="hud">
+        <div class="hud-item">
+          <span class="hud-label">Score</span>
+          <span id="scoreValue" class="hud-value">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Best</span>
+          <span id="bestValue" class="hud-value">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Strobe</span>
+          <span id="strobeValue" class="hud-value">2.0 Hz</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">Harmony</span>
+          <span id="harmonyValue" class="hud-value">100%</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="canvas-frame">
+      <canvas id="gameCanvas" width="900" height="560" aria-label="Bonsai Stroboscope Game Canvas"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <p class="overlay-kicker">Zen Rhythm &amp; Light</p>
+          <h2 id="overlayTitle">Bonsai Stroboscope</h2>
+          <p id="overlayDesc" class="overlay-desc">
+            Move with <strong>WASD / Arrows</strong> or <strong>Mouse</strong>.
+            Press <strong>Space</strong> or <strong>Click</strong> during the strobe flash to harvest glowing blossoms and clear shadow mites.
+          </p>
+          <button id="startBtn" class="btn-primary" type="button">Enter Terrace</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="terrace-footer">
+      <div class="controls-hint">
+        <span><kbd>WASD</kbd> / <kbd>Mouse</kbd> Move</span>
+        <span><kbd>Space</kbd> / <kbd>Click</kbd> Pulse</span>
+        <span><kbd>Q</kbd> / <kbd>E</kbd> Strobe Speed</span>
+        <span><kbd>P</kbd> Pause</span>
+      </div>
+      <div class="footer-actions">
+        <button id="pauseBtn" class="btn-secondary" type="button">Pause</button>
+        <button id="resetBtn" class="btn-secondary" type="button">Reset</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
